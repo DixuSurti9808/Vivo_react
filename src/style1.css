@@ -1,0 +1,13 @@
+.image-container {
+  overflow: hidden;        /* hides overflow when zooming */
+  border-radius: 20px;     /* optional, matches your UI */
+}
+
+.zoom-image {
+  width: 100%;
+  transition: transform 0.4s ease; /* smooth animation */
+}
+
+.image-container:hover .zoom-image {
+  transform: scale(1.08); /* adjust zoom level */
+}
