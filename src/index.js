@@ -1,14 +1,10 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
-import './css/bootstrap.min.css';
-import './js/bootstrap.bundle.min.js';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 
-
-
-import { Routes,Route, BrowserRouter } from 'react-router-dom';
+import {BrowserRouter } from 'react-router-dom';
 
 //import './style.css';
 
