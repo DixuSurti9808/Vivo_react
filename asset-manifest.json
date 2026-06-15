@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/Vivo_react/static/css/main.9a139552.css",
-    "main.js": "/Vivo_react/static/js/main.a6674377.js",
+    "main.css": "/Vivo_react/static/css/main.4a1d8e95.css",
+    "main.js": "/Vivo_react/static/js/main.c379cea3.js",
     "static/js/453.1b6eee14.chunk.js": "/Vivo_react/static/js/453.1b6eee14.chunk.js",
     "static/media/v0.jpg": "/Vivo_react/static/media/v0.020302082bd14213f696.jpg",
     "static/media/faqposter.png": "/Vivo_react/static/media/faqposter.413e0af17f14eea56f2b.png",
@@ -35,12 +35,12 @@
     "static/media/x200.jpg": "/Vivo_react/static/media/x200.2d4c61cf909fcac6d7a8.jpg",
     "static/media/a1.jpg": "/Vivo_react/static/media/a1.bce2361b17dab3888945.jpg",
     "index.html": "/Vivo_react/index.html",
-    "main.9a139552.css.map": "/Vivo_react/static/css/main.9a139552.css.map",
-    "main.a6674377.js.map": "/Vivo_react/static/js/main.a6674377.js.map",
+    "main.4a1d8e95.css.map": "/Vivo_react/static/css/main.4a1d8e95.css.map",
+    "main.c379cea3.js.map": "/Vivo_react/static/js/main.c379cea3.js.map",
     "453.1b6eee14.chunk.js.map": "/Vivo_react/static/js/453.1b6eee14.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.9a139552.css",
-    "static/js/main.a6674377.js"
+    "static/css/main.4a1d8e95.css",
+    "static/js/main.c379cea3.js"
   ]
 }
