@@ -9,6 +9,7 @@ import pimg8 from './image/Y39_PURPLE.png';
 import pimg9 from './image/T4 Ultra.png';
 import { Route, Routes } from 'react-router-dom';
 
+import './style1.css';
 import V60 from './v60';
 import Y400 from './y400';
 import T4 from './t4';

@@ -83,7 +83,7 @@ function Y400()
                         </div>
                     </div>
                     <div className="card-footer border-0 bg-white text-center">
-                        <button className="btn btn-warning">Add to Cart</button>
+                        <button className="btn btn-warning mx-3">Add to Cart</button>
                         <button className="btn btn-success">Buy Now</button>
                     </div>
                 </div>
