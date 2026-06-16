@@ -9,7 +9,7 @@ import pimg8 from './image/Y39_PURPLE.png';
 import pimg9 from './image/T4 Ultra.png';
 import { Route, Routes } from 'react-router-dom';
 
-import './style1.css';
+import "./product.css";
 import V60 from './v60';
 import Y400 from './y400';
 import T4 from './t4';
@@ -25,7 +25,7 @@ function Product()
         <div className="row">
             <p className="text-center fw-bold fs-5 mt-3 name">Our Products</p>
             <div className="col-md-4">
-                <div className="card px-2 mt-2 img-hover-zoom" >
+                <div className="card px-2 mt-2 hover-image" >
                     <img className="card-img-top mt-2" src={pimg1} alt=" " />
                     <div className="card-body">
                         <h4 className="card-title">V60</h4>
@@ -36,7 +36,7 @@ function Product()
             </div>
     
             <div className="col-md-4">
-                <div className="card px-2 mt-2 img-hover-zoom" >
+                <div className="card px-2 mt-2 hover-image" >
                     <img className="card-img-top mt-2" src={pimg2} alt=" "/>
                     <div className="card-body">
                         <h4 className="card-title">Y400 Pro 5G</h4>
@@ -47,7 +47,7 @@ function Product()
             </div>
     
             <div className="col-md-4">
-                <div className="card px-2 mt-2 img-hover-zoom" >
+                <div className="card px-2 mt-2 hover-image" >
                     <img className="card-img-top mt-2" src={pimg3} alt=" "/>
                     <div className="card-body">
                         <h4 className="card-title">T4 5G</h4>
@@ -63,7 +63,7 @@ function Product()
     <div className="container-fluid ">
         <div className="row">
             <div className="col-md-4">
-                <div className="card px-2 mt-5 img-hover-zoom" >
+                <div className="card px-2 mt-5 hover-image" >
                     <img className="card-img-top mt-2" src={pimg4} alt=" " />
                     <div className="card-body">
                         <h4 className="card-title">X Fold 5</h4>
@@ -74,7 +74,7 @@ function Product()
             </div>
     
             <div className="col-md-4">
-                <div className="card px-2 mt-5 img-hover-zoom" >
+                <div className="card px-2 mt-5 hover-image" >
                     <img className="card-img-top mt-2" src={pimg5} alt=" " />
                     <div className="card-body">
                         <h4 className="card-title">V50e</h4>
@@ -85,7 +85,7 @@ function Product()
             </div>
     
             <div className="col-md-4">
-                <div className="card px-2 mt-5 img-hover-zoom" >
+                <div className="card px-2 mt-5 hover-image" >
                     <img className="card-img-top mt-2" src={pimg6} alt=" " />
                     <div className="card-body">
                         <h4 className="card-title">V40e</h4>
@@ -100,34 +100,34 @@ function Product()
     <div classNameName="container-fluid ">
         <div className="row">
             <div className="col-md-4">
-                <div className="card px-2 mt-5 img-hover-zoom" style={{width:"400px"}}>
+                <div className="card px-2 mt-5 hover-image" style={{width:"400px"}}>
                     <img className="card-img-top mt-2" src={pimg7} alt=" " />
                     <div className="card-body">
                         <h4 className="card-title">v30</h4>
                         <p className="card-text">₹38,999</p>
-                        <a href='' className="btn btn-primary">Buy</a>
+                        <a href='/' className="btn btn-primary">Buy</a>
                     </div>
                 </div>
             </div>
     
             <div className="col-md-4">
-                <div className="card px-2 mt-5 img-hover-zoom" style={{width:"400px"}}>
+                <div className="card px-2 mt-5 hover-image" style={{width:"400px"}}>
                     <img className="card-img-top mt-2" src={pimg8} alt=" " />
                     <div className="card-body">
                         <h4 className="card-title">Y39 5G</h4>
                         <p className="card-text">₹19,999</p>
-                        <a href='' className="btn btn-primary">Buy</a>
+                        <a href='/' className="btn btn-primary">Buy</a>
                     </div>
                 </div>
             </div>
     
             <div className="col-md-4">
-                <div className="card px-2 mt-5 img-hover-zoom" style={{width:"400px"}}>
+                <div className="card px-2 mt-5 hover-image" style={{width:"400px"}}>
                     <img className="card-img-top mt-2" src={pimg9} alt=" " />
                     <div className="card-body">
                         <h4 className="card-title">T4 Ultra</h4>
                         <p className="card-text">₹29,999</p>
-                        <a href='' className="btn btn-primary">Buy</a>
+                        <a href='/' className="btn btn-primary">Buy</a>
                     </div>
                 </div>
             </div>
